@@ -2,6 +2,8 @@
 <h3 align="center">Applied AI Engineer · LLM Applications · LLM Evaluation</h3>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/tatiana-sleptsova-352a82a6/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:tnsleptsova@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Based_in-Portugal_🇵🇹-006600?style=for-the-badge" alt="Portugal"/>
 </p>
 
@@ -25,6 +27,7 @@
 | [**contamination_pipeline**](https://github.com/tatia-sl/contamination_pipeline) | Pipeline for detecting benchmark contamination in LLMs, with four detectors combined into a Contamination Risk Score · [live report](https://tatia-sl.github.io/contamination_pipeline/) | Python · pandas · OpenAI & Gemini APIs |
 | [**Beutty, AI salon assistant**](https://salon-ai-app.netlify.app/) | Telegram bot for salon management: voice-recorded visits, clients, stock and write-offs, with RU/EN/PT-PT localization | Python · PostgreSQL · OpenAI · Telegram API |
 | [**campaign-budget-agent**](https://github.com/tatia-sl/campaign-budget-agent) | Built for the HackerRank Orchestrate hackathon, Dec 2026 ([challenge brief](https://github.com/interviewstreet/hackerrank-orchestrate-december26)): a tool-calling agent that decides which ads to fund across 30 client campaigns. It inspects images and video, applies budget guardrails, and has a separate evaluator with an LLM judge. Processed 500 requests for about $0.013 each | Python · OpenAI API · Function calling · Vision · SQLite |
+| **beGrowing** | Mobile habit-tracking app, in development: daily challenges with check-ins, reminders, and circles of friends who support each other | React Native · Expo · TypeScript · Supabase |
 | **Hype Agent** | RAG agent that answers recruiters' questions about my experience and projects | Python · RAG · LLM |
 
 ---
