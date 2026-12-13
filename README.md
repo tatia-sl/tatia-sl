@@ -24,6 +24,7 @@
 |---|---|---|
 | [**contamination_pipeline**](https://github.com/tatia-sl/contamination_pipeline) | Pipeline for detecting benchmark contamination in LLMs, with four detectors combined into a Contamination Risk Score · [live report](https://tatia-sl.github.io/contamination_pipeline/) | Python · pandas · OpenAI & Gemini APIs |
 | [**Beutty, AI salon assistant**](https://salon-ai-app.netlify.app/) | Telegram bot for salon management: voice-recorded visits, clients, stock and write-offs, with RU/EN/PT-PT localization | Python · PostgreSQL · OpenAI · Telegram API |
+| **Campaign Budget Agent** | Built for the HackerRank Orchestrate hackathon, Dec 2026 ([challenge brief](https://github.com/interviewstreet/hackerrank-orchestrate-december26)): a tool-calling agent that decides which ads to fund across 30 client campaigns. It inspects images and video, applies budget guardrails, and has a separate evaluator with an LLM judge. Processed 500 requests for about $0.013 each | Python · OpenAI API · Function calling · Vision · SQLite |
 | **Hype Agent** | RAG agent that answers recruiters' questions about my experience and projects | Python · RAG · LLM |
 
 ---
