@@ -53,7 +53,6 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=tatia-sl&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
   <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=tatia-sl&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 <p align="center">
